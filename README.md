@@ -47,4 +47,9 @@ To use the YT-Recap application, follow these steps:
     python3 app.py
     ```
 
+### HTTPS Deployment Note
+
+The application runs over HTTP by default, which is suitable for local development. If the app is exposed publicly, HTTPS is recommended to avoid transmitting API keys and requests in plaintext.
+
+For small-scale or prototype deployments, a reverse proxy such as ngrok can be used to provide HTTPS without modifying the application code. For longer-term deployments, a standard web server (for example, Nginx with TLS) is recommended.
 
